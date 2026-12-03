@@ -269,7 +269,7 @@ document.querySelectorAll('.sheet > *:not(header)').forEach(function(n){n.classL
 </script>
 <script>
 (function(){
-var EMAILS=["aswinsekhar38@gmail.com"]; /* RSVP and greetings recipient */
+var EMAILS=["nayanaanna42@gmail.com"]; /* RSVP and greetings recipient */
 function mail(subject,body){if(!EMAILS.length)return false;location.href='mailto:'+EMAILS.join(',')+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);return true}
 function done(el,form,sent){form.style.display='none';el.style.display='block';el.textContent=sent?'Thank you! Your mail app should open with your message. Please press Send to deliver it.':'Thank you! (Sample page: nothing is sent yet.)'}
 var f=document.getElementById('f');if(f)f.addEventListener('submit',function(ev){ev.preventDefault();var d=new FormData(f);
